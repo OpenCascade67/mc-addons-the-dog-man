@@ -1,0 +1,52 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "dogman:police_car",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["dogman", "police_car", "vehicle", "inanimate"] },
+      "minecraft:health": { "value": 30, "max": 30 },
+      "minecraft:collision_box": { "width": 2.2, "height": 1.7 },
+      "minecraft:movement": { "value": 0.45 },
+      "minecraft:movement.basic": {},
+      "minecraft:navigation.walk": { "avoid_water": true },
+      "minecraft:jump.static": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:breathable": { "total_supply": 15, "suffocate_time": 0, "breathes_water": true },
+      "minecraft:nameable": {},
+      "minecraft:persistent": {},
+      "minecraft:damage_sensor": {
+        "triggers": [
+          { "cause": "fall", "deals_damage": "no" },
+          { "cause": "drowning", "deals_damage": "no" },
+          { "cause": "suffocation", "deals_damage": "no" }
+        ]
+      },
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "controlling_seat": 0,
+        "crouching_skip_interact": true,
+        "family_types": ["player"],
+        "interact_text": "action.interact.dogman.drive",
+        "pull_in_entities": false,
+        "seats": [
+          { "position": [0.35, 0.35, 0.0] },
+          { "position": [-0.35, 0.35, 0.0] }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:variable_max_auto_step": {
+        "base_value": 1.0625,
+        "controlled_value": 1.0625,
+        "jump_prevented_value": 1.0625
+      },
+      "minecraft:loot": { "table": "loot_tables/entities/police_car.json" }
+    }
+  }
+}

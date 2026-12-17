@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:chief",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/chief" },
+      "geometry": { "default": "geometry.dogman.chief" },
+      "animations": {
+        "look_at_target": "animation.common.look_at_target",
+        "walk_legs": "animation.dogman.walk_legs",
+        "walk_arms": "animation.dogman.walk_arms",
+        "attack": "animation.dogman.attack"
+      },
+      "scripts": {
+        "animate": ["look_at_target", "walk_legs", "walk_arms", { "attack": "variable.attack_time > 0.0" }]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#6fb0e0", "overlay_color": "#8a5a2b" }
+    }
+  }
+}

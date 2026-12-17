@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:eighty_hd",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/eighty_hd" },
+      "geometry": { "default": "geometry.dogman.eighty_hd" },
+      "animations": {
+        "walk_legs": "animation.dogman.walk_legs",
+        "walk_arms": "animation.dogman.walk_arms"
+      },
+      "scripts": {
+        "animate": ["walk_legs", "walk_arms"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#b9dcf0", "overlay_color": "#e39a35" }
+    }
+  }
+}

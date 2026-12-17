@@ -1,0 +1,66 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.dogman.walk_legs": {
+      "loop": true,
+      "bones": {
+        "rightLeg": { "rotation": ["math.cos(query.modified_distance_moved * 38.17) * 50.0 * math.min(1.0, query.modified_move_speed)", 0, 0] },
+        "leftLeg": { "rotation": ["math.cos(query.modified_distance_moved * 38.17 + 180.0) * 50.0 * math.min(1.0, query.modified_move_speed)", 0, 0] }
+      }
+    },
+    "animation.dogman.walk_arms": {
+      "loop": true,
+      "bones": {
+        "rightArm": { "rotation": ["math.cos(query.modified_distance_moved * 38.17 + 180.0) * 35.0 * math.min(1.0, query.modified_move_speed)", 0, 0] },
+        "leftArm": { "rotation": ["math.cos(query.modified_distance_moved * 38.17) * 35.0 * math.min(1.0, query.modified_move_speed)", 0, 0] }
+      }
+    },
+    "animation.dogman.walk_left_arm": {
+      "loop": true,
+      "bones": {
+        "leftArm": { "rotation": ["math.cos(query.modified_distance_moved * 38.17) * 35.0 * math.min(1.0, query.modified_move_speed)", 0, 0] }
+      }
+    },
+    "animation.dogman.attack": {
+      "loop": true,
+      "bones": {
+        "rightArm": { "rotation": ["-math.sin(variable.attack_time * 180.0) * 90.0", 0, 0] },
+        "leftArm": { "rotation": ["-math.sin(variable.attack_time * 180.0) * 90.0", 0, 0] }
+      }
+    },
+    "animation.dogman.tail_wag": {
+      "loop": true,
+      "bones": {
+        "tail": { "rotation": [0, "math.sin(query.life_time * 120.0) * 12.0", 0] }
+      }
+    },
+    "animation.dogman.hover": {
+      "loop": true,
+      "bones": {
+        "root": { "position": [0, "math.sin(query.life_time * 150.0) * 1.0", 0] },
+        "tail": { "rotation": ["math.sin(query.life_time * 200.0) * 10.0", 0, 0] }
+      }
+    },
+    "animation.dogman.wheels": {
+      "loop": true,
+      "bones": {
+        "wheelFR": { "rotation": ["query.modified_distance_moved * 300.0", 0, 0] },
+        "wheelFL": { "rotation": ["query.modified_distance_moved * 300.0", 0, 0] },
+        "wheelBR": { "rotation": ["query.modified_distance_moved * 300.0", 0, 0] },
+        "wheelBL": { "rotation": ["query.modified_distance_moved * 300.0", 0, 0] }
+      }
+    },
+    "animation.dogman.siren": {
+      "loop": true,
+      "bones": {
+        "siren": {
+          "scale": [
+            "1.0 + math.max(0.0, math.sin(query.life_time * 720.0)) * 0.2",
+            "1.0 + math.max(0.0, math.sin(query.life_time * 720.0)) * 0.2",
+            "1.0 + math.max(0.0, math.sin(query.life_time * 720.0)) * 0.2"
+          ]
+        }
+      }
+    }
+  }
+}

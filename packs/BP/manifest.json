@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "The Dog Man (Behavior)",
+    "description": "Dog Man, Chief, Petey, Li'l Petey, Sarah Hatoff, Molly, 80-HD and the police car!",
+    "uuid": "f57343d1-3b4e-4e82-a866-c3b71b436ea4",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "fa4db861-ae86-48a7-b279-14575f91050b",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "8251cf0c-f1ad-471d-b01f-7aaac31ba9d2",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "81364894-382e-4977-9fee-0fb5a77e4cbc",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.11.0"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:molly",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/molly" },
+      "geometry": { "default": "geometry.dogman.molly" },
+      "animations": {
+        "look_at_target": "animation.common.look_at_target",
+        "hover": "animation.dogman.hover"
+      },
+      "scripts": {
+        "animate": ["look_at_target", "hover"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#5cbf3a", "overlay_color": "#ffffff" }
+    }
+  }
+}

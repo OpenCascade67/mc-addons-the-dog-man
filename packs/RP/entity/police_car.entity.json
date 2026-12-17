@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:police_car",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/police_car" },
+      "geometry": { "default": "geometry.dogman.police_car" },
+      "animations": {
+        "wheels": "animation.dogman.wheels",
+        "siren": "animation.dogman.siren"
+      },
+      "scripts": {
+        "animate": ["wheels", { "siren": "query.has_rider" }]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#f4f4f4", "overlay_color": "#a9d4f0" }
+    }
+  }
+}

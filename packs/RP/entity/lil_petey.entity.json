@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:lil_petey",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/lil_petey" },
+      "geometry": { "default": "geometry.dogman.lil_petey" },
+      "animations": {
+        "look_at_target": "animation.common.look_at_target",
+        "walk_legs": "animation.dogman.walk_legs",
+        "walk_arms": "animation.dogman.walk_arms",
+        "tail_wag": "animation.dogman.tail_wag"
+      },
+      "scripts": {
+        "animate": ["look_at_target", "walk_legs", "walk_arms", "tail_wag"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#f0a040", "overlay_color": "#1b1b1b" }
+    }
+  }
+}

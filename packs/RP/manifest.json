@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "The Dog Man (Resources)",
+    "description": "Models and textures for The Dog Man addon.",
+    "uuid": "81364894-382e-4977-9fee-0fb5a77e4cbc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ece4cfd2-7fdd-40ec-9492-30afd9969a9c",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "f57343d1-3b4e-4e82-a866-c3b71b436ea4",
+      "version": [1, 0, 0]
+    }
+  ]
+}

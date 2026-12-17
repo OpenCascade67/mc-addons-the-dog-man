@@ -1,0 +1,23 @@
+## The Dog Man addon
+entity.dogman:dog_man.name=Dog Man
+entity.dogman:chief.name=Chief
+entity.dogman:petey.name=Petey
+entity.dogman:lil_petey.name=Li'l Petey
+entity.dogman:sarah_hatoff.name=Sarah Hatoff
+entity.dogman:molly.name=Molly
+entity.dogman:eighty_hd.name=80-HD
+entity.dogman:police_car.name=Police Car
+
+item.spawn_egg.entity.dogman:dog_man.name=Spawn Dog Man
+item.spawn_egg.entity.dogman:chief.name=Spawn Chief
+item.spawn_egg.entity.dogman:petey.name=Spawn Petey
+item.spawn_egg.entity.dogman:lil_petey.name=Spawn Li'l Petey
+item.spawn_egg.entity.dogman:sarah_hatoff.name=Spawn Sarah Hatoff
+item.spawn_egg.entity.dogman:molly.name=Spawn Molly
+item.spawn_egg.entity.dogman:eighty_hd.name=Spawn 80-HD
+item.spawn_egg.entity.dogman:police_car.name=Spawn Police Car
+
+item.dogman:chips.name=Chips
+
+action.interact.dogman.ride=Ride 80-HD
+action.interact.dogman.drive=Drive

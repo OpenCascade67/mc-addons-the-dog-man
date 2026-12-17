@@ -1,0 +1,21 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dogman:sarah_hatoff",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dogman/sarah_hatoff" },
+      "geometry": { "default": "geometry.dogman.sarah_hatoff" },
+      "animations": {
+        "look_at_target": "animation.common.look_at_target",
+        "walk_legs": "animation.dogman.walk_legs",
+        "walk_left_arm": "animation.dogman.walk_left_arm"
+      },
+      "scripts": {
+        "animate": ["look_at_target", "walk_legs", "walk_left_arm"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": { "base_color": "#e8681c", "overlay_color": "#2f5fae" }
+    }
+  }
+}
