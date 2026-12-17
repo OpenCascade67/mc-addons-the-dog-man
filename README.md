@@ -5,12 +5,25 @@ Li'l Petey, Sarah Hatoff, Molly, 80-HD and a drivable police car.
 
 ## Download
 
-**[⬇ Download TheDogMan.mcaddon](https://github.com/OpenCascade67/mc-addons-the-dog-man/raw/main/dist/TheDogMan.mcaddon)**
+**[⬇ Download TheDogMan-1.0.1.mcaddon](https://github.com/OpenCascade67/mc-addons-the-dog-man/raw/main/dist/TheDogMan-1.0.1.mcaddon)**
 
-1. Open the downloaded `TheDogMan.mcaddon` file. Minecraft starts and imports both packs.
+1. Open the downloaded `.mcaddon` file. Minecraft starts and imports both packs.
 2. Create or edit a world. Under **Behavior Packs**, turn on **The Dog Man (Behavior)**.
    The resource pack is added with it.
 3. No experiments are needed. Needs Minecraft Bedrock 1.21.0 or newer.
+
+### Updating to a new version
+
+The file name includes the version (for example `TheDogMan-1.0.1.mcaddon`), so check that
+you opened the new one.
+
+1. If Minecraft says **"Duplicate pack"**, you opened a version that is already installed,
+   usually an older download. Download the file again from the link above.
+2. If the new version still won't import, remove the old one first: **Settings › Storage**,
+   then under **Behavior Packs** and **Resource Packs** delete *The Dog Man*. Then open the
+   new `.mcaddon`. Your worlds are not deleted.
+3. In each world, open **Behavior Packs** and check the version shown under *The Dog Man*.
+   If it still says the old version, deactivate the pack and activate it again.
 
 ## The mobs
 
@@ -82,7 +95,8 @@ powershell -ExecutionPolicy Bypass -File tools/build.ps1
 ```
 
 This regenerates `packs/RP/models`, the textures and `docs/previews`, checks every JSON
-file, and writes `dist/TheDogMan.mcaddon`.
+file, checks that both manifests carry the same version, writes
+`dist/TheDogMan-<version>.mcaddon` and updates the download link at the top of this README.
 
 | Folder | Contents |
 |---|---|
