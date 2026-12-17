@@ -475,18 +475,32 @@ $models['police_car'] = @(
 )
 
 # ---------------------------------------------------------------- Molly (1 x 1 x 1 block, flying)
-$g = '#5cbf3a'; $gD = '#3d8a26'; $ant = '#2a2a2a'
+$g = '#5cbf3a'; $gD = '#3d8a26'; $lash = '#151515'; $lashOut = '#3a3a3a'
+# Long eyelashes, like the drawing: three per eye rising from the top edge of each eye
+# (x 1..5 and -5..-1), sticking out in front of the face. Inner lash is tallest, the middle
+# one curls outward and the outer one steps out past the side of the head.
+function MollyLashes([int]$side) {
+    # $side = 1 for the eye at +x, -1 for the eye at -x; a cube [a, a+w] mirrors to [-(a+w), -a].
+    $specs = @(
+        @(1.5, 9, 1, 4, $lash),   # inner, tall
+        @(3, 9, 1, 3, $lash),     # middle
+        @(4, 12, 1, 1, $lash),    # middle tip, curling out
+        @(5, 9, 1, 1, $lashOut),  # outer, stepping outward
+        @(6, 10, 1, 1, $lashOut),
+        @(7, 11, 1, 1, $lashOut)
+    )
+    foreach ($s in $specs) {
+        $x = $s[0]; if ($side -lt 0) { $x = -($s[0] + $s[2]) }
+        Cube @($x, $s[1], -6.5) @($s[2], $s[3], 1) (F $s[4])
+    }
+}
 $models['molly'] = @(
     (Bone 'root' '' @(0, 0, 0)),
-    (Bone 'head' 'root' @(0, 6, -2) @(
+    (Bone 'head' 'root' @(0, 6, -2) (@(
         (Cube @(-6, 2, -6) @(12, 8, 8) (F $g) @{
             north = (F $g @((Rx 1 1 4 4 '#ffffff'), (Rx 7 1 4 4 '#ffffff'), (Rx 2 2 2 2 $K), (Rx 8 2 2 2 $K), (Rx 3 6 6 1 $K), (Rx 2 5 1 1 $K), (Rx 9 5 1 1 $K)))
         }),
-        (Cube @(-2, 10, -5) @(4, 2, 5) (F $g)),
-        (Cube @(-5, 10, -4) @(1, 3, 1) (F $ant)),
-        (Cube @(4, 10, -4) @(1, 3, 1) (F $ant)),
-        (Cube @(-6, 12, -4) @(1, 1, 1) (F $ant)),
-        (Cube @(5, 12, -4) @(1, 1, 1) (F $ant)))),
+        (Cube @(-2, 10, -5) @(4, 2, 5) (F $g))) + @(MollyLashes 1) + @(MollyLashes -1))),
     (Bone 'body' 'root' @(0, 4, 2) @(
         (Cube @(-4, 2, 2) @(8, 5, 6) (F $g)))),
     (Bone 'tail' 'body' @(0, 4, 8) @(
