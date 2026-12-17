@@ -452,7 +452,10 @@ $models['eighty_hd'] = @(
 
 # ---------------------------------------------------------------- Police car (3 long x 2 wide x 2 tall, front = north)
 $cb = '#a9d4f0'; $cbD = '#6fa8d6'; $wh = '#f4f4f4'; $tire = '#24359a'; $hub = '#c8d0b0'; $bump = '#8a8a8a'; $red = '#d62a2a'
-$carSide = F $wh @((Rx 0 0 22 11 $cb), (Rx 0 11 22 1 $cbD), (Rx 10 0 1 11 $cbD), (P 7 14 $gold $crown8))
+# Windows: clear glass (transparent pixels) inside a dark-blue frame, so you can see in and out.
+$glassFrame = '#2f5f93'
+$carSide = F $wh @((Rx 0 0 22 12 $glassFrame), (Rx 1 1 9 10 'none'), (Rx 11 1 10 10 'none'), (P 7 14 $gold $crown8))
+$carEnd = F $wh @((Rx 0 0 28 12 $glassFrame), (Rx 1 1 26 10 'none'))
 $wheel = F $tire
 $wheelSide = F $tire @((Rx 3 3 2 2 $hub))
 $models['police_car'] = @(
@@ -460,7 +463,7 @@ $models['police_car'] = @(
     (Bone 'body' 'root' @(0, 0, 0) @(
         (Cube @(-14, 5, -22) @(28, 9, 12) (F $cb) @{ north = (F $cb @((Rx 2 2 4 2 '#fff2a0'), (Rx 22 2 4 2 '#fff2a0'))) }),
         (Cube @(-14, 5, 12) @(28, 8, 10) (F $cb) @{ south = (F $cb @((Rx 2 2 4 2 '#e03030'), (Rx 22 2 4 2 '#e03030'))) }),
-        (Cube @(-14, 5, -10) @(28, 23, 22) (F $wh @((Rx 0 0 28 11 $cb), (Rx 0 11 28 1 $cbD))) @{ east = $carSide; west = $carSide; up = (F $wh); down = (F $wh) }),
+        (Cube @(-14, 5, -10) @(28, 23, 22) $carEnd @{ east = $carSide; west = $carSide; up = (F $wh); down = (F $wh) }),
         (Cube @(-12, 3, -24) @(24, 4, 2) (F $bump)),
         (Cube @(-12, 3, 22) @(24, 4, 2) (F $bump)))),
     (Bone 'siren' 'body' @(0, 28, 0) @(
